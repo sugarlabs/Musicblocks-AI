@@ -90,7 +90,7 @@ Projects in Music Blocks -
   ```bash
   chainlit create-secret
   ```
-13. Go to this website and create an API key by logging in https://literalai.com/ and place it in the .env file as LITERAL_API_KEY="<your_literal_API_key>"
+13. *(Deprecated / optional)* Previously instructed users to create a `LITERAL_API_KEY` at `https://literalai.com/` (used by Chainlit for optional tracing and chat history persistence). Because that site is no longer reachable and `LITERAL_API_KEY` is not referenced in this repository's code, you can safely skip this step.
 14. Then run this command to create a vector database this will take time 
   ```bash
   python ingest.py
