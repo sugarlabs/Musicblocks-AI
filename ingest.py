@@ -1,9 +1,8 @@
 from langchain_community.document_loaders import PyPDFLoader, DirectoryLoader
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
 import os
-
 DATA_PATH = 'data/'
 DB_CHROMA_PATH = 'vectorstore/db_chroma'
 
