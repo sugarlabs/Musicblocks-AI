@@ -12,3 +12,4 @@ python-Levenshtein
 googlesearch-python
 chromadb
 python-docx
+langchain-text-splitters
